@@ -1,6 +1,6 @@
 # Northwatch BioSystems (`jmbailey-bio`) — Open Verified Translational Biomedical Research
 
-[![Research Portal](https://img.shields.io/badge/3D_Research_Portal-northwatchbio.com-2563EB?logo=githubpages&logoColor=white)](https://northwatchbio.com) [![Executive Brief](https://img.shields.io/badge/Executive_Fact_Sheet-brief.pdf-0284C7)](https://northwatchbio.com/brief.pdf) [![Live Playground](https://img.shields.io/badge/faers--dedup-Live_Demo-059669)](https://northwatchbio.com/faers-dedup.html) [![Blind ADMET](https://img.shields.io/badge/OpenADMET_Blind_CV-0.795_ρ-7C3AED)](https://northwatchbio.com/brief.pdf) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-63-0F766E)](#published-preprints) [![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![X](https://img.shields.io/badge/X-@northwatchbio-0F172A?logo=x&logoColor=white)](https://x.com/northwatchbio)
+[![Research Portal](https://img.shields.io/badge/3D_Research_Portal-northwatchbio.com-2563EB?logo=githubpages&logoColor=white)](https://northwatchbio.com) [![Executive Brief](https://img.shields.io/badge/Executive_Fact_Sheet-brief.pdf-0284C7)](https://northwatchbio.com/brief.pdf) [![Live Playground](https://img.shields.io/badge/faers--dedup-Live_OpenFDA-059669)](https://northwatchbio.com/faers-dedup.html) [![Blind ADMET](https://img.shields.io/badge/OpenADMET_Blind_CV-0.795_ρ-7C3AED)](https://northwatchbio.com/admet.html) [![FDA Labels](https://img.shields.io/badge/FDA_Label_Audit-11_Drugs_MPS-D97706)](https://northwatchbio.com/labels.html) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-63-0F766E)](#published-preprints) [![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![X](https://img.shields.io/badge/X-@northwatchbio-0F172A?logo=x&logoColor=white)](https://x.com/northwatchbio)
 
 **Northwatch BioSystems (Maine)** — independent computational pharmacology, FDA FAERS drug-safety forensics, and structure-guided degrader engineering led by **Jacob M. Bailey**.
 
@@ -80,4 +80,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://northwatchbio.com](https://northwatchbio.com)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T18:32:48Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T18:46:59Z`</sub>
