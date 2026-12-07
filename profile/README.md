@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-52-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-53-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **FCRN-ANTAGONISTS-AUTOIMMUNE-IGG** — FcRn Antagonists (Efgartigimod, Rozanolixizumab, Nipocalimab) vs. Complement C5 Bl… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24943304-007EC6)](https://doi.org/10.5281/zenodo.24943304) | [FCRN-ANTAGONISTS-AUTOIMMUNE-IGG](https://github.com/jmbailey-bio/FcRn-Antagonist-Translational-Atlas) [![CI](https://github.com/jmbailey-bio/FcRn-Antagonist-Translational-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/FcRn-Antagonist-Translational-Atlas/actions/workflows/verify.yml) |
 | **ETAR-CARDIORENAL-ERA** — Dual ETAR/AT1R Versus Selective Endothelin-A Antagonism in Glomerular Disease: Hum… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24943244-007EC6)](https://doi.org/10.5281/zenodo.24943244) | [ETAR-CARDIORENAL-ERA](https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal) [![CI](https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal/actions/workflows/verify.yml) |
 | **SERPINA1** — Alpha-1 antitrypsin polymerization blockade in SERPINA1 deficiency: 2026 cryptic-p… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24942720-007EC6)](https://doi.org/10.5281/zenodo.24942720) | [SERPINA1](https://github.com/jmbailey-bio/SERPINA1) [![CI](https://github.com/jmbailey-bio/SERPINA1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SERPINA1/actions/workflows/verify.yml) |
 | **KMT2A** — Translational Pharmacology Audit of Oncogenic KMT2A (MLL1) Rearrangements and Meni… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24942127-007EC6)](https://doi.org/10.5281/zenodo.24942127) | *Zenodo preprint* |
@@ -64,4 +65,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T15:40:47Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T15:43:16Z`</sub>
