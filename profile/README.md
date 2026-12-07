@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-10-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-11-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **COMPLEMENT-CFB-C3-C5** — Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural … | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24915213-007EC6)](https://doi.org/10.5281/zenodo.24915213) | [COMPLEMENT-CFB-C3-C5](https://github.com/jmbailey-bio/Complement-Convertase-Translational-Atlas) [![CI](https://github.com/jmbailey-bio/Complement-Convertase-Translational-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Complement-Convertase-Translational-Atlas/actions/workflows/verify.yml) |
 | **MYH7** — Structural Pharmacology, Multi-Cohort Human HCM Transcriptomics, and First-Year He… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24915020-007EC6)](https://doi.org/10.5281/zenodo.24915020) | [MYH7](https://github.com/jmbailey-bio/MYH7-Cardiac-Myosin-Modulators) [![CI](https://github.com/jmbailey-bio/MYH7-Cardiac-Myosin-Modulators/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/MYH7-Cardiac-Myosin-Modulators/actions/workflows/verify.yml) |
 | **TTR** — Post-CARDIO-TTRansform Translational Atlas of Transthyretin Amyloidosis: Modality-… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24914625-007EC6)](https://doi.org/10.5281/zenodo.24914625) | [TTR](https://github.com/jmbailey-bio/TTR) [![CI](https://github.com/jmbailey-bio/TTR/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/TTR/actions/workflows/verify.yml) |
 | **TREM2-VHB937** — TREM2 IgSF-Domain Agonist VHB937 (PDB 32MG): 3D Structural Epitope & Variant Foren… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24914190-007EC6)](https://doi.org/10.5281/zenodo.24914190) | [TREM2-VHB937](https://github.com/jmbailey-bio/TREM2-VHB937) [![CI](https://github.com/jmbailey-bio/TREM2-VHB937/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/TREM2-VHB937/actions/workflows/verify.yml) |
@@ -22,4 +23,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T04:26:57Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T04:38:32Z`</sub>
