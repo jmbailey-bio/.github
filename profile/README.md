@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-26-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-27-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **PCSK9-ORAL-ALLOSTERIC** — Orthogonal PCSK9 Allosteric vs Catalytic-Interface Pharmacology: 2026 Laroprovstat… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-https://doi.org/10.5281/zenodo.24921866-007EC6)](https://doi.org/https://doi.org/10.5281/zenodo.24921866) | [PCSK9-ORAL-ALLOSTERIC](https://github.com/jmbailey-bio/PCSK9-Oral-Allosteric-Modality-Atlas) [![CI](https://github.com/jmbailey-bio/PCSK9-Oral-Allosteric-Modality-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PCSK9-Oral-Allosteric-Modality-Atlas/actions/workflows/verify.yml) |
 | **PKLR** — Translational Pharmacology of Red-Cell Pyruvate Kinase (PKLR) Allosteric Activatio… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24921525-007EC6)](https://doi.org/10.5281/zenodo.24921525) | [PKLR](https://github.com/jmbailey-bio/PKLR) [![CI](https://github.com/jmbailey-bio/PKLR/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PKLR/actions/workflows/verify.yml) |
 | **RET** — RET Translational Pharmacology: Fusion vs. Point-Mutation DepMap Essentiality, Mul… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24921263-007EC6)](https://doi.org/10.5281/zenodo.24921263) | *Zenodo preprint* |
 | **14-3-3-CRAF-MOLECULAR-GLUE** — Sequence-Encoded Cooperativity and Cross-Client Selectivity of 14-3-3sigma/C-RAF p… | Chemistry: Degraders & Allosteric Design | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24920538-007EC6)](https://doi.org/10.5281/zenodo.24920538) | [14-3-3-CRAF-MOLECULAR-GLUE](https://github.com/jmbailey-bio/14-3-3-CRAF-Molecular-Glue) [![CI](https://github.com/jmbailey-bio/14-3-3-CRAF-Molecular-Glue/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/14-3-3-CRAF-Molecular-Glue/actions/workflows/verify.yml) |
@@ -38,4 +39,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T08:38:58Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T08:53:57Z`</sub>
