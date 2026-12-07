@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-29-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-30-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **KLKB1** — Kallikrein-kinin inhibition in hereditary angioedema: modality-stratified safety r… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24925577-007EC6)](https://doi.org/10.5281/zenodo.24925577) | [KLKB1](https://github.com/jmbailey-bio/KLKB1) [![CI](https://github.com/jmbailey-bio/KLKB1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/KLKB1/actions/workflows/verify.yml) |
 | **PARKINSONS-LRRK2-SNCA** — Allosteric ROC-GTPase Switching & R1441C Activation of Full-Length LRRK2 (Cell 202… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24923205-007EC6)](https://doi.org/10.5281/zenodo.24923205) | [PARKINSONS-LRRK2-SNCA](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA) [![CI](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA/actions/workflows/verify.yml) |
 | **MS-ANTI-CD20-CLADRIBINE-SAFETY** — Comparative Infection, Hypogammaglobulinemia, Immune-Mediated Colitis, and Carry-O… | Clinical Trial & FAERS Intelligence | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24923165-007EC6)](https://doi.org/10.5281/zenodo.24923165) | [MS-ANTI-CD20-CLADRIBINE-SAFETY](https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance) [![CI](https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance/actions/workflows/verify.yml) |
 | **PCSK9-ORAL-ALLOSTERIC** — Orthogonal PCSK9 Allosteric vs Catalytic-Interface Pharmacology: 2026 Laroprovstat… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-https://doi.org/10.5281/zenodo.24921866-007EC6)](https://doi.org/https://doi.org/10.5281/zenodo.24921866) | [PCSK9-ORAL-ALLOSTERIC](https://github.com/jmbailey-bio/PCSK9-Oral-Allosteric-Modality-Atlas) [![CI](https://github.com/jmbailey-bio/PCSK9-Oral-Allosteric-Modality-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PCSK9-Oral-Allosteric-Modality-Atlas/actions/workflows/verify.yml) |
@@ -41,4 +42,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T09:24:16Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T09:56:09Z`</sub>
