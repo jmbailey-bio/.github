@@ -83,4 +83,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://northwatchbio.com](https://northwatchbio.com)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T19:59:35Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T20:00:03Z`</sub>
