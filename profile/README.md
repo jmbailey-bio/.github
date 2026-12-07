@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-4-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-8-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -15,6 +15,10 @@ Every published study in this organization pairs **100% live primary public data
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code Repository |
 | :--- | :--- | :---: | :--- | :--- |
+| **TREM2-VHB937** — TREM2 IgSF-Domain Agonist VHB937 (PDB 32MG): 3D Structural Epitope & Variant Forensic… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24914190-007EC6)](https://doi.org/10.5281/zenodo.24914190) | [TREM2-VHB937](https://github.com/jmbailey-bio/TREM2-VHB937) |
+| **KRAS** — Multi-Modal Target-Triage Audit of Oncogenic KRAS in NSCLC and Colorectal Cancer: Ref… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24914126-007EC6)](https://doi.org/10.5281/zenodo.24914126) | [KRAS](https://github.com/jmbailey-bio/KRAS) |
+| **IDH1** — Empirical Auditing of Foundation Perturbation Models, Glioma/AML/CCA-Stratified Hepat… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24914088-007EC6)](https://doi.org/10.5281/zenodo.24914088) | [IDH1](https://github.com/jmbailey-bio/IDH1) |
+| **FGFR2** — Empirical Auditing of Foundation Perturbation Models, Disease-Stratified Hyperphospha… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24913914-007EC6)](https://doi.org/10.5281/zenodo.24913914) | [FGFR2](https://github.com/jmbailey-bio/FGFR2) |
 | **BTK** — Verified AI Target-Triage of Bruton's Tyrosine Kinase (BTK): Multi-Cohort CLL/MCL/MZL… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24913422-007EC6)](https://doi.org/10.5281/zenodo.24913422) | [BTK](https://github.com/jmbailey-bio/BTK) |
 | **PIK3CA** — Empirical Auditing of Foundation Perturbation Models, Breast-Cancer-Stratified SGLT2i… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24911693-007EC6)](https://doi.org/10.5281/zenodo.24911693) | [PIK3CA](https://github.com/jmbailey-bio/PIK3CA) |
 | **MEN1** — Empirical Auditing of Foundation Perturbation Models, AML-Stratified Post-Marketing P… | Oncology Target-Triage | 2026-12-06 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24910051-007EC6)](https://doi.org/10.5281/zenodo.24910051) | [MEN1](https://github.com/jmbailey-bio/MEN1) |
@@ -22,4 +26,4 @@ Every published study in this organization pairs **100% live primary public data
 
 Browse the full searchable catalog with abstracts at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T03:35:18Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T04:09:24Z`</sub>
