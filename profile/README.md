@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-northwatchbio.com-2563EB?logo=githubpages&logoColor=white)](https://northwatchbio.com) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://northwatchbio.com/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-59-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-northwatchbio.com-2563EB?logo=githubpages&logoColor=white)](https://northwatchbio.com) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://northwatchbio.com/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-60-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **ADC-PAYLOAD-TARGET-ONCOLOGY-SAFETY** — Payload- Versus Target-Driven Pharmacovigilance and FDA Boxed Warning Alignment of… | Clinical Trial & FAERS Intelligence | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24946950-007EC6)](https://doi.org/10.5281/zenodo.24946950) | [ADC-PAYLOAD-TARGET-ONCOLOGY-SAFETY](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance) [![CI](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml) |
 | **AKT1** — Isoform-Specific Genetic Dependency, Indication-Stratified Pharmacovigilance, and … | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24945972-007EC6)](https://doi.org/10.5281/zenodo.24945972) | *Zenodo preprint* |
 | **NPC1** — Niemann-Pick disease type C (NPC1): late-2026 NPC1-NPC2 bis-sterol cryo-EM footpri… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24946398-007EC6)](https://doi.org/10.5281/zenodo.24946398) | [NPC1](https://github.com/jmbailey-bio/NPC1) [![CI](https://github.com/jmbailey-bio/NPC1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/NPC1/actions/workflows/verify.yml) |
 | **SHP2-ALLOSTERIC-LATCH-TUNNEL** — Dual-Site Tunnel and Covalent-Lysine Latch Allosteric Inhibition of Human SHP2 (PT… | Chemistry: Degraders & Allosteric Design | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24945966-007EC6)](https://doi.org/10.5281/zenodo.24945966) | [SHP2-ALLOSTERIC-LATCH-TUNNEL](https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel) [![CI](https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel/actions/workflows/verify.yml) |
@@ -71,4 +72,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://northwatchbio.com](https://northwatchbio.com)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T17:30:02Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T17:48:51Z`</sub>
