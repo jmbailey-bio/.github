@@ -18,8 +18,8 @@ Every published study in this organization pairs **100% live primary public data
 | **BTK** — Verified AI Target-Triage of Bruton's Tyrosine Kinase (BTK): Multi-Cohort CLL/MCL/MZL… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24913422-007EC6)](https://doi.org/10.5281/zenodo.24913422) | [BTK](https://github.com/jmbailey-bio/BTK) |
 | **PIK3CA** — Empirical Auditing of Foundation Perturbation Models, Breast-Cancer-Stratified SGLT2i… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24911693-007EC6)](https://doi.org/10.5281/zenodo.24911693) | [PIK3CA](https://github.com/jmbailey-bio/PIK3CA) |
 | **MEN1** — Empirical Auditing of Foundation Perturbation Models, AML-Stratified Post-Marketing P… | Oncology Target-Triage | 2026-12-06 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24910051-007EC6)](https://doi.org/10.5281/zenodo.24910051) | [MEN1](https://github.com/jmbailey-bio/MEN1) |
-| **PDGFRA** — PDGFRA — Verified AI Translational Target & Pharmacovigilance Audit | Oncology Target-Triage | 2026-12-06 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24907882-007EC6)](https://doi.org/10.5281/zenodo.24907882) | *Zenodo preprint* |
+| **PDGFRA** — Empirical Auditing of Foundation Perturbation Models in Precision Oncology: Multi-Mod… | Oncology Target-Triage | 2026-12-06 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24907882-007EC6)](https://doi.org/10.5281/zenodo.24907882) | [PDGFRA](https://github.com/jmbailey-bio/PDGFRA) |
 
 Browse the full searchable catalog with abstracts at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T03:27:27Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T03:35:18Z`</sub>
