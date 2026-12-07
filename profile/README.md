@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-19-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-20-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **BCL2** — Indication-Stratified Real-World Pharmacovigilance, Multi-Cohort Transcriptomics, … | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24918993-007EC6)](https://doi.org/10.5281/zenodo.24918993) | [BCL2](https://github.com/jmbailey-bio/BCL2) [![CI](https://github.com/jmbailey-bio/BCL2/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/BCL2/actions/workflows/verify.yml) |
 | **NIRSEVIMAB-INFANT-SAFETY-REPORTING** — Age completeness and ascertainment of hypersensitivity in spontaneous reports ment… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24918482-007EC6)](https://doi.org/10.5281/zenodo.24918482) | [NIRSEVIMAB-INFANT-SAFETY-REPORTING](https://github.com/jmbailey-bio/nirsevimab-infant-safety-reporting) [![CI](https://github.com/jmbailey-bio/nirsevimab-infant-safety-reporting/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/nirsevimab-infant-safety-reporting/actions/workflows/verify.yml) |
 | **CFTR** — Post-TIMBERLINE & CF STORM Translational Atlas of Cystic Fibrosis (CFTR): Multi-Co… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24918550-007EC6)](https://doi.org/10.5281/zenodo.24918550) | [CFTR](https://github.com/jmbailey-bio/CFTR) [![CI](https://github.com/jmbailey-bio/CFTR/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/CFTR/actions/workflows/verify.yml) |
 | **ESR1** — Translational Pharmacology of Estrogen Receptor Alpha (ESR1) in ER+/HER2- Breast C… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24918321-007EC6)](https://doi.org/10.5281/zenodo.24918321) | [ESR1](https://github.com/jmbailey-bio/ESR1) [![CI](https://github.com/jmbailey-bio/ESR1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ESR1/actions/workflows/verify.yml) |
@@ -31,4 +32,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T07:05:33Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T07:23:34Z`</sub>
