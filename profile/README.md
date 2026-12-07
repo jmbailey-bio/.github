@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-47-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-48-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **JAK2** — Translational Pharmacology Audit of Oncogenic JAK2 (V617F & Myeloproliferative Neo… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24939746-007EC6)](https://doi.org/10.5281/zenodo.24939746) | *Zenodo preprint* |
 | **PARP-INHIBITORS-PAN-TUMOR-SAFETY** — Comparative Pharmacovigilance, ClinicalTrials.gov Registry Synthesis, and 2026 FDA… | Clinical Trial & FAERS Intelligence | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24937843-007EC6)](https://doi.org/10.5281/zenodo.24937843) | [PARP-INHIBITORS-PAN-TUMOR-SAFETY](https://github.com/jmbailey-bio/PARP-Inhibitors-Pan-Tumor-Pharmacovigilance) [![CI](https://github.com/jmbailey-bio/PARP-Inhibitors-Pan-Tumor-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PARP-Inhibitors-Pan-Tumor-Pharmacovigilance/actions/workflows/verify.yml) |
 | **ALDOSTERONE-CARDIORENAL** — Aldosterone Synthase Inhibition Versus Mineralocorticoid Receptor Antagonism in Ca… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24937747-007EC6)](https://doi.org/10.5281/zenodo.24937747) | [ALDOSTERONE-CARDIORENAL](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal) [![CI](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Aldosterone-Synthase-vs-MRA-Cardiorenal/actions/workflows/verify.yml) |
 | **FXN** — Frataxin deficiency and KEAP1-NRF2 modulation in Friedreich ataxia: blood and dose… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24937061-007EC6)](https://doi.org/10.5281/zenodo.24937061) | [FXN](https://github.com/jmbailey-bio/FXN) [![CI](https://github.com/jmbailey-bio/FXN/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/FXN/actions/workflows/verify.yml) |
@@ -59,4 +60,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T14:22:26Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T14:26:43Z`</sub>
