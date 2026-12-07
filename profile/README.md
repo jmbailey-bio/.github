@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-37-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-38-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **FGFR3** — Translational Pharmacology of Oncogenic FGFR3 (Urothelial Carcinoma, t(4;14) Myelo… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24932101-007EC6)](https://doi.org/10.5281/zenodo.24932101) | *Zenodo preprint* |
 | **CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY** — Comparative Cardiotoxicity, Hepatotoxicity, Interstitial Lung Disease, Venous Thro… | Clinical Trial & FAERS Intelligence | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24931604-007EC6)](https://doi.org/10.5281/zenodo.24931604) | [CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY](https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance) [![CI](https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance/actions/workflows/verify.yml) |
 | **PDE4B-IPF-FIBROSIS** — PDE4B-Preferential Inhibition in Pulmonary Fibrosis (Nerandomilast / JASCAYD): Mul… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24929985-007EC6)](https://doi.org/10.5281/zenodo.24929985) | [PDE4B-IPF-FIBROSIS](https://github.com/jmbailey-bio/PDE4B-Nerandomilast-Pulmonary-Fibrosis) [![CI](https://github.com/jmbailey-bio/PDE4B-Nerandomilast-Pulmonary-Fibrosis/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PDE4B-Nerandomilast-Pulmonary-Fibrosis/actions/workflows/verify.yml) |
 | **BRAF** — BRAF Translational Pharmacology: Class I/II/III Dependency Stratification, Multi-C… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24926913-007EC6)](https://doi.org/10.5281/zenodo.24926913) | *Zenodo preprint* |
@@ -49,4 +50,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T11:44:37Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T11:49:34Z`</sub>
