@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-24-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-25-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **RET** — RET Translational Pharmacology: Fusion vs. Point-Mutation DepMap Essentiality, Mul… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24921263-007EC6)](https://doi.org/10.5281/zenodo.24921263) | *Zenodo preprint* |
 | **14-3-3-CRAF-MOLECULAR-GLUE** — Sequence-Encoded Cooperativity and Cross-Client Selectivity of 14-3-3sigma/C-RAF p… | Chemistry: Degraders & Allosteric Design | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24920538-007EC6)](https://doi.org/10.5281/zenodo.24920538) | [14-3-3-CRAF-MOLECULAR-GLUE](https://github.com/jmbailey-bio/14-3-3-CRAF-Molecular-Glue) [![CI](https://github.com/jmbailey-bio/14-3-3-CRAF-Molecular-Glue/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/14-3-3-CRAF-Molecular-Glue/actions/workflows/verify.yml) |
 | **MET** — MET Translational Pharmacology: Exon-14 Skipping vs. Amplification CRISPR Essentia… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24919907-007EC6)](https://doi.org/10.5281/zenodo.24919907) | [MET](https://github.com/jmbailey-bio/MET) [![CI](https://github.com/jmbailey-bio/MET/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/MET/actions/workflows/verify.yml) |
 | **JAK1-TYK2-POVORCITINIB-AUTOIMMUNE** — Allosteric TYK2 JH2 vs. Selective Catalytic JAK1/JAK3 Inhibition in Autoimmune Der… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24919554-007EC6)](https://doi.org/10.5281/zenodo.24919554) | [JAK1-TYK2-POVORCITINIB-AUTOIMMUNE](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas) [![CI](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/JAK1-TYK2-Allosteric-Selectivity-Atlas/actions/workflows/verify.yml) |
@@ -36,4 +37,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T08:13:18Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T08:31:35Z`</sub>
