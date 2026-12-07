@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-34-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-35-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **BRAF** — BRAF Translational Pharmacology: Class I/II/III Dependency Stratification, Multi-C… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24926913-007EC6)](https://doi.org/10.5281/zenodo.24926913) | *Zenodo preprint* |
 | **ROS1** — ROS1 Translational Pharmacology: Fusion-Guide DepMap Blindspots, Multi-Cohort Huma… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24926209-007EC6)](https://doi.org/10.5281/zenodo.24926209) | *Zenodo preprint* |
 | **SLC6A19-ALLOSTERIC-INHIBITION** — Allosteric Inhibition and Substrate-Gating Mechanics of the Human Neutral Amino Ac… | Chemistry: Degraders & Allosteric Design | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24926298-007EC6)](https://doi.org/10.5281/zenodo.24926298) | [SLC6A19-ALLOSTERIC-INHIBITION](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition) [![CI](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition/actions/workflows/verify.yml) |
 | **ERBB2** — ERBB2 (HER2) Translational Pharmacology: Amplification vs. Exon-20 Insertion DepMa… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24926091-007EC6)](https://doi.org/10.5281/zenodo.24926091) | *Zenodo preprint* |
@@ -46,4 +47,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T10:13:25Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T10:21:13Z`</sub>
