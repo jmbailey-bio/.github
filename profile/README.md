@@ -68,4 +68,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T16:16:06Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T16:55:37Z`</sub>
