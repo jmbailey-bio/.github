@@ -1,8 +1,13 @@
-# jmbailey-bio — Open Verified Translational Biomedical Research
+# Northwatch BioSystems (`jmbailey-bio`) — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-northwatchbio.com-2563EB?logo=githubpages&logoColor=white)](https://northwatchbio.com) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://northwatchbio.com/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-63-0F766E)](#published-preprints)
+[![Research Portal](https://img.shields.io/badge/3D_Research_Portal-northwatchbio.com-2563EB?logo=githubpages&logoColor=white)](https://northwatchbio.com) [![Executive Brief](https://img.shields.io/badge/Executive_Fact_Sheet-brief.pdf-0284C7)](https://northwatchbio.com/brief.pdf) [![Live Playground](https://img.shields.io/badge/faers--dedup-Live_Demo-059669)](https://northwatchbio.com/faers-dedup.html) [![Blind ADMET](https://img.shields.io/badge/OpenADMET_Blind_CV-0.795_ρ-7C3AED)](https://northwatchbio.com/brief.pdf) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-63-0F766E)](#published-preprints) [![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![X](https://img.shields.io/badge/X-@northwatchbio-0F172A?logo=x&logoColor=white)](https://x.com/northwatchbio)
 
-Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
+**Northwatch BioSystems (Maine)** — independent computational pharmacology, FDA FAERS drug-safety forensics, and structure-guided degrader engineering led by **Jacob M. Bailey**.
+
+- **3D Research Portal (63 preprints · 56 with 3D PDBs):** [https://northwatchbio.com](https://northwatchbio.com)
+- **1-Page Executive Fact Sheet (PDF):** [https://northwatchbio.com/brief.pdf](https://northwatchbio.com/brief.pdf)
+- **Open-Source `faers-dedup` (`v0.1.0`, MIT, JOSS-ready):** [github.com/jmbailey-bio/faers-dedup](https://github.com/jmbailey-bio/faers-dedup) · [Interactive Browser Playground](https://northwatchbio.com/faers-dedup.html)
+- **Partnerships, Wet-Lab Validation & SBIR Inquiries:** `jacob@northwatchbio.com` · `grants@northwatchbio.com`
 
 Every published study pairs **100% live primary public datasets** (OpenFDA FAERS, full FDA prescribing labels, RCSB PDB/CCD 3D coordinates, NCBI GEO, Broad DepMap, Open Targets, ClinicalTrials.gov) with **standalone, CI-verified Python analysis pipelines** and an **independent 3-pass verification board** before minting a Zenodo DOI.
 
@@ -75,4 +80,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://northwatchbio.com](https://northwatchbio.com)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T18:28:02Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T18:32:48Z`</sub>
