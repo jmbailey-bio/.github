@@ -1,6 +1,6 @@
 # jmbailey-bio — Open Verified Translational Biomedical Research
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-16-0F766E)](#published-preprints)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0000-6433-5772-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6433-5772) [![Research Portal](https://img.shields.io/badge/3D_Research_Portal-jmbailey-bio.github.io-2563EB?logo=githubpages&logoColor=white)](https://jmbailey-bio.github.io) [![RSS Feed](https://img.shields.io/badge/RSS_Atom_Feed-Subscribe-F97316?logo=rss&logoColor=white)](https://jmbailey-bio.github.io/feed.xml) [![Preprints](https://img.shields.io/badge/Live_Zenodo_Preprints-17-0F766E)](#published-preprints)
 
 Independent computational pharmacology, structural biology, and real-world pharmacovigilance research led by **Jacob M. Bailey**.
 
@@ -9,6 +9,7 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 ## Published Preprints
 | Target / Topic | Division | Date | Zenodo DOI | Code & CI Audit |
 | :--- | :--- | :---: | :--- | :--- |
+| **ESR1** — Translational Pharmacology of Estrogen Receptor Alpha (ESR1) in ER+/HER2- Breast C… | Oncology Target-Triage | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24918321-007EC6)](https://doi.org/10.5281/zenodo.24918321) | [ESR1](https://github.com/jmbailey-bio/ESR1) [![CI](https://github.com/jmbailey-bio/ESR1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ESR1/actions/workflows/verify.yml) |
 | **INCRETIN-ALLOSTERIC-MASH** — Intracellular Allosteric Triple-Incretin Agonism (SIM1: PDB 9XN2/9XN3/9XN4), Multi… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-https://doi.org/10.5281/zenodo.24918244-007EC6)](https://doi.org/https://doi.org/10.5281/zenodo.24918244) | [INCRETIN-ALLOSTERIC-MASH](https://github.com/jmbailey-bio/Incretin-Allosteric-Triple-Agonism-MASH) [![CI](https://github.com/jmbailey-bio/Incretin-Allosteric-Triple-Agonism-MASH/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Incretin-Allosteric-Triple-Agonism-MASH/actions/workflows/verify.yml) |
 | **ALS-SOD1-ADORE-TOFERSEN** — De Novo Monomeric SOD1 Binder Interface & ALS Variant Audit (PDB 23WU), Multi-Coho… | Frontier Science Funnels | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24918181-007EC6)](https://doi.org/10.5281/zenodo.24918181) | [ALS-SOD1-ADORE-TOFERSEN](https://github.com/jmbailey-bio/ALS-SOD1-ADORE-TOFERSEN) [![CI](https://github.com/jmbailey-bio/ALS-SOD1-ADORE-TOFERSEN/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ALS-SOD1-ADORE-TOFERSEN/actions/workflows/verify.yml) |
 | **CRBN-CYS287-ALLOSTERIC-SWITCH** — Bidirectional Allosteric Control of the Cereblon (CRBN) Cryptic Cys287 Switch: 3D … | Chemistry: Degraders & Allosteric Design | 2026-12-07 | [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24917653-007EC6)](https://doi.org/10.5281/zenodo.24917653) | [CRBN-CYS287-ALLOSTERIC-SWITCH](https://github.com/jmbailey-bio/CRBN-Cys287-Allosteric-Switch) [![CI](https://github.com/jmbailey-bio/CRBN-Cys287-Allosteric-Switch/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/CRBN-Cys287-Allosteric-Switch/actions/workflows/verify.yml) |
@@ -28,4 +29,4 @@ Every published study pairs **100% live primary public datasets** (OpenFDA FAERS
 
 Explore interactive **3D PDB structures**, searchable abstracts, and the **Atom RSS feed** at **[https://jmbailey-bio.github.io](https://jmbailey-bio.github.io)**.
 
-<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T06:47:17Z`</sub>
+<sub>Automatically synchronized from the verified lineage registry · Last updated `2026-12-07T06:57:27Z`</sub>
